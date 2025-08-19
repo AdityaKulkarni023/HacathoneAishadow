@@ -1,0 +1,37 @@
+{
+  "emails": [
+    {
+      "id": "email-1",
+      "from": "rahul.sharma@company.com",
+      "fromName": "Rahul Sharma",
+      "subject": "API Delay Query",
+      "content": "Hi John, Can you confirm the status of the API integration? The client is asking for an update on the timeline. Thanks!",
+      "timestamp": "2025-01-08T09:30:00Z",
+      "priority": "High",
+      "read": false,
+      "category": "work"
+    },
+    {
+      "id": "email-2",
+      "from": "sarah.johnson@company.com",
+      "fromName": "Sarah Johnson",
+      "subject": "Bug Fix Confirmation",
+      "content": "Can you confirm if the bug fix for the mobile responsiveness is complete? We need to update the client before the demo.",
+      "timestamp": "2025-01-08T08:45:00Z",
+      "priority": "Medium",
+      "read": false,
+      "category": "work"
+    },
+    {
+      "id": "email-3",
+      "from": "mike.brown@client.com",
+      "fromName": "Mike Brown",
+      "subject": "Project Timeline Discussion",
+      "content": "Looking forward to our meeting today. Could you prepare an overview of the current project status and next milestones?",
+      "timestamp": "2025-01-08T07:20:00Z",
+      "priority": "Medium",
+      "read": true,
+      "category": "client"
+    }
+  ]
+}

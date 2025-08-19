@@ -1,0 +1,36 @@
+{
+  "meetings": [
+    {
+      "id": "meeting-1",
+      "title": "Client Demo & Review",
+      "time": "2025-01-08T14:00:00Z",
+      "duration": 60,
+      "attendees": ["John Doe", "Mike Brown", "Sarah Johnson"],
+      "location": "Conference Room A / Zoom",
+      "agenda": [
+        "Demo current progress",
+        "Discuss upcoming milestones",
+        "Address client feedback"
+      ],
+      "relatedTasks": ["TASK-234", "TASK-189"],
+      "relatedEmails": ["email-3"],
+      "priority": "High"
+    },
+    {
+      "id": "meeting-2",
+      "title": "Weekly Team Sync",
+      "time": "2025-01-08T16:30:00Z",
+      "duration": 30,
+      "attendees": ["John Doe", "Rahul Sharma", "Sarah Johnson", "Alex Chen"],
+      "location": "Teams Meeting",
+      "agenda": [
+        "Sprint retrospective",
+        "Blockers discussion",
+        "Next week planning"
+      ],
+      "relatedTasks": ["TASK-156"],
+      "relatedEmails": ["email-1"],
+      "priority": "Medium"
+    }
+  ]
+}

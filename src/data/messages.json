@@ -1,0 +1,31 @@
+{
+  "messages": [
+    {
+      "id": "msg-1",
+      "from": "Alex Chen",
+      "content": "Hey John, can you help with the database connection issue? Getting timeout errors.",
+      "timestamp": "2025-01-08T10:15:00Z",
+      "platform": "Slack",
+      "channel": "#dev-support",
+      "urgent": true
+    },
+    {
+      "id": "msg-2",
+      "from": "Sarah Johnson",
+      "content": "The client loved the new UI! Great work on the responsive fixes 🎉",
+      "timestamp": "2025-01-08T09:45:00Z",
+      "platform": "Teams",
+      "channel": "Project Team",
+      "urgent": false
+    },
+    {
+      "id": "msg-3",
+      "from": "Rahul Sharma",
+      "content": "Can we schedule a quick call to discuss the API documentation structure?",
+      "timestamp": "2025-01-08T08:30:00Z",
+      "platform": "Slack",
+      "channel": "#api-team",
+      "urgent": false
+    }
+  ]
+}

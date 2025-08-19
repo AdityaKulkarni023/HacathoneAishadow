@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-234",
+      "title": "Frontend Bug Fix #234",
+      "description": "Fix responsive layout issues on mobile devices",
+      "priority": "High",
+      "status": "In Progress",
+      "dueDate": "2025-01-08",
+      "assignee": "John Doe",
+      "project": "WebApp v2.0",
+      "estimatedHours": 4,
+      "tags": ["bug", "frontend", "mobile"]
+    },
+    {
+      "id": "TASK-189",
+      "title": "API Documentation Update",
+      "description": "Update REST API documentation for v2.1 release",
+      "priority": "Medium",
+      "status": "To Do",
+      "dueDate": "2025-01-10",
+      "assignee": "John Doe",
+      "project": "API Gateway",
+      "estimatedHours": 6,
+      "tags": ["documentation", "api"]
+    },
+    {
+      "id": "TASK-156",
+      "title": "Database Migration Script",
+      "description": "Create migration script for user preferences table",
+      "priority": "Low",
+      "status": "Review",
+      "dueDate": "2025-01-12",
+      "assignee": "John Doe",
+      "project": "Backend Services",
+      "estimatedHours": 3,
+      "tags": ["database", "migration"]
+    }
+  ]
+}
